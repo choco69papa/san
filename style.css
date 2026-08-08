@@ -1,0 +1,441 @@
+@charset "UTF-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family:
+    "Yu Gothic",
+    "Hiragino Kaku Gothic ProN",
+    "Noto Sans JP",
+    sans-serif;
+  color: #2f352f;
+  background: #f5f3ed;
+  line-height: 1.9;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(90%, 1120px);
+  margin: 0 auto;
+}
+
+.narrow {
+  max-width: 900px;
+}
+
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 10;
+  background: rgba(245, 243, 237, .94);
+  border-bottom: 1px solid rgba(50, 60, 50, .12);
+  backdrop-filter: blur(10px);
+}
+
+.header-inner {
+  width: min(92%, 1200px);
+  min-height: 76px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: serif;
+  font-size: 22px;
+  letter-spacing: .08em;
+  color: #29372c;
+}
+
+.logo span {
+  font-size: 15px;
+  margin-left: 8px;
+  color: #71806d;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+  font-size: 14px;
+  letter-spacing: .08em;
+}
+
+nav a:hover {
+  color: #657b63;
+}
+
+.hero {
+  min-height: 720px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    linear-gradient(120deg, rgba(36, 51, 42, .88), rgba(76, 91, 72, .48)),
+    url("images/original.jpg") center 42% / cover no-repeat;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(20, 27, 22, .55), transparent 55%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: min(90%, 1000px);
+  color: #fff;
+  text-align: center;
+  padding-top: 70px;
+}
+
+.eyebrow {
+  font-size: 14px;
+  letter-spacing: .35em;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-family: serif;
+  font-size: clamp(44px, 7vw, 88px);
+  font-weight: 500;
+  letter-spacing: .12em;
+  line-height: 1.25;
+}
+
+.hero-sub {
+  margin-top: 18px;
+  font-size: 15px;
+  letter-spacing: .18em;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 42px;
+  padding: 12px 34px;
+  border: 1px solid rgba(255,255,255,.7);
+  font-size: 13px;
+  letter-spacing: .16em;
+  transition: .3s;
+}
+
+.hero-button:hover {
+  background: #fff;
+  color: #344136;
+}
+
+section {
+  padding: 110px 0;
+}
+
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  margin-bottom: 50px;
+}
+
+.section-heading span {
+  color: #80907b;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  letter-spacing: .12em;
+}
+
+.section-heading h2 {
+  font-family: serif;
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 500;
+  letter-spacing: .08em;
+}
+
+.mountain-info {
+  background: #f5f3ed;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #d9d8d0;
+  border-left: 1px solid #d9d8d0;
+}
+
+.info-card {
+  padding: 30px;
+  border-right: 1px solid #d9d8d0;
+  border-bottom: 1px solid #d9d8d0;
+}
+
+.info-card p {
+  color: #7b8877;
+  font-size: 12px;
+  letter-spacing: .14em;
+  margin-bottom: 8px;
+}
+
+.info-card h3 {
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: .05em;
+}
+
+.report {
+  background: #ebe9e0;
+}
+
+.lead {
+  font-family: serif;
+  font-size: 20px;
+  line-height: 2.1;
+  margin-bottom: 50px;
+  color: #41473f;
+}
+
+.story {
+  font-size: 15px;
+  line-height: 2.35;
+}
+
+.story p {
+  margin-bottom: 28px;
+}
+
+.closing {
+  color: #687663;
+  font-family: serif;
+  font-size: 17px;
+  margin-top: 42px;
+}
+
+.route-section {
+  background: #f5f3ed;
+}
+
+.route-line {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  position: relative;
+  gap: 0;
+}
+
+.route-line::before {
+  content: "";
+  position: absolute;
+  top: 67px;
+  left: 4%;
+  right: 4%;
+  height: 1px;
+  background: #bdc5b8;
+}
+
+.route-item {
+  position: relative;
+  text-align: center;
+  padding: 0 10px;
+}
+
+.time {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  color: #64755f;
+  margin-bottom: 18px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border: 3px solid #f5f3ed;
+  background: #667762;
+  border-radius: 50%;
+  margin: 0 auto 24px;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 0 0 1px #667762;
+}
+
+.route-item h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.route-item p {
+  font-size: 12px;
+  color: #7c8278;
+}
+
+.route-note {
+  margin-top: 60px;
+  padding: 22px 25px;
+  border: 1px solid #d4d5cc;
+  text-align: center;
+  font-family: serif;
+  letter-spacing: .08em;
+}
+
+.closing-section {
+  background: #354236;
+  color: #fff;
+  text-align: center;
+  padding: 120px 0;
+}
+
+.number {
+  color: #b7c2ae;
+  font-family: Georgia, serif;
+  letter-spacing: .2em;
+  margin-bottom: 25px;
+}
+
+.closing-section h2 {
+  font-family: serif;
+  font-weight: 400;
+  font-size: clamp(34px, 5vw, 62px);
+  line-height: 1.55;
+  letter-spacing: .1em;
+}
+
+.closing-section p:last-child {
+  margin-top: 35px;
+  color: #cbd2c6;
+  font-size: 13px;
+  letter-spacing: .12em;
+}
+
+footer {
+  padding: 30px 0;
+  background: #29342b;
+  color: #cdd2ca;
+  text-align: center;
+}
+
+footer p {
+  font-family: serif;
+  letter-spacing: .12em;
+}
+
+footer small {
+  color: #8f9a8d;
+}
+
+@media (max-width: 800px) {
+  .header-inner {
+    min-height: 64px;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .hero {
+    min-height: 620px;
+  }
+
+  section {
+    padding: 75px 0;
+  }
+
+  .info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .route-line {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .route-line::before {
+    top: 35px;
+    bottom: 35px;
+    left: calc(50% - 1px);
+    right: auto;
+    width: 1px;
+    height: auto;
+  }
+
+  .route-item {
+    display: grid;
+    grid-template-columns: 1fr 50px 1fr;
+    align-items: center;
+    min-height: 90px;
+    text-align: left;
+  }
+
+  .time {
+    text-align: right;
+    margin: 0;
+    padding-right: 16px;
+  }
+
+  .dot {
+    margin: auto;
+  }
+
+  .route-item h3,
+  .route-item p {
+    grid-column: 3;
+    margin-left: 16px;
+  }
+
+  .route-item h3 {
+    grid-row: 1;
+  }
+
+  .route-item p {
+    grid-row: 2;
+  }
+
+  .route-note {
+    line-height: 2;
+  }
+}
+
+@media (max-width: 520px) {
+  .logo {
+    font-size: 18px;
+  }
+
+  .logo span {
+    font-size: 12px;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-card {
+    padding: 22px;
+  }
+
+  .story {
+    font-size: 14px;
+    line-height: 2.2;
+  }
+
+  .lead {
+    font-size: 18px;
+  }
+}
